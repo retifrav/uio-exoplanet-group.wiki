@@ -1,3 +1,1 @@
-# Knowledge base
-
-This is uio-exoplanet-group project knowledge base.
+GitHub wikis are retarted.
